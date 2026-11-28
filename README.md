@@ -27,7 +27,7 @@ $$\quad$$
 
 <p align="center">
   <a href="https://jesterscircus.atabook.org">
-    <img width="200" alt="37263" src="https://github.com/user-attachments/assets/fc451291-6d75-4e2a-9aa0-551c8bcabede" />
+    <img width="500" alt="37263" src="https://github.com/user-attachments/assets/fc451291-6d75-4e2a-9aa0-551c8bcabede" />
   </a>
 </p>
 
