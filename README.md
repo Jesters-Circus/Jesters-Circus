@@ -4,12 +4,12 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=74856D&multiline=true&width=435&lines=You're+staying%3F+You+won't+leave%3F" alt="Typing SVG" /></a>
+  <img width="1000" alt="42708" src="https://github.com/user-attachments/assets/15716ab5-168c-4551-8a8b-5ac9e19f181f" />
 </p>
 
 
 <p align="center">
-  <img width="2500" height="2500" alt="37263" src="https://github.com/user-attachments/assets/086cbfb1-1a9f-4f5c-9691-04795a62bd84" />
+  <img width="1000" alt="42709" src="https://github.com/user-attachments/assets/4efc843f-c52c-4bf4-9383-381662f61282" />
 </p>
 
 $$\quad$$
@@ -20,10 +20,7 @@ $$\quad$$
 
 <p align="left">
 $$\color{#787D2D}{\text{ɪ ᴄᴀɴ ᴏɴʟʏ ꜰʀɪᴇɴᴅ ʏᴏᴜ ᴏɴᴄᴇ ᴡᴇ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴇᴀᴄʜ ᴏᴛʜᴇʀ ʙᴇᴛᴛᴇʀ.}}$$
-<p align="right">
-$$\color{#866224}{\text{ᴅᴏ ᴛᴀᴋᴇ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴍᴀᴋᴇ ᴀʟᴏᴛ ᴏꜰ ᴊᴏᴋᴇꜱ.}}$$
-
-$$\quad$$
+<p align="right"> $$\color{#866224}{\text{ᴅᴏ ᴛᴀᴋᴇ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴍᴀᴋᴇ ᴀʟᴏᴛ ᴏꜰ ᴊᴏᴋᴇꜱ.}}$$
 
 <p align="center">
   <a href="https://jesterscircus.atabook.org">
@@ -31,14 +28,3 @@ $$\quad$$
   </a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E2C1E7&center=true&width=435&lines=Strawpage" /></p>
-  </p>
-
-<p align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/fc451291-6d75-4e2a-9aa0-551c8bcabede"
-    width="400"
-    alt="decor"
-  >
-</p>
