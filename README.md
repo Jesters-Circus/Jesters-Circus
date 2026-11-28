@@ -34,3 +34,5 @@ $$\quad$$
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E2C1E7&center=true&width=435&lines=Strawpage" /></p>
   </p>
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/97216886-b46c-45f7-b292-7a5d582b0cf0" width=99 height=100 > </p>
