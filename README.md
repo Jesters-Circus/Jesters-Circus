@@ -25,4 +25,12 @@ $$\color{#866224}{\text{ᴅᴏ ᴛᴀᴋᴇ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴍᴀᴋ
 
 $$\quad$$
 
-<p align="center"> <a href="https://jesterscircus.atabook.org/">​🇦​​🇹​​🇦​​🇧​​🇴​​🇴​​🇰​</a> . <a href="https://jesterscircuses.straw.page">​🇸​​🇹​​🇷​​🇦​​🇼​​🇵​​🇦​​🇬​​🇪​</a>
+<p align="center">
+  <a href="https://jesterscircus.atabook.org">
+    <img width="200" height="200" alt="37263" src="https://github.com/user-attachments/assets/fc451291-6d75-4e2a-9aa0-551c8bcabede" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=E2C1E7&center=true&width=435&lines=Strawpage" /></p>
+  </p>
