@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://ghtb-counter.vercel.app/api/counter?username=Jesters-Circus&label=Robloxians&color=101616&labelColor=787D2D&labelBgColor=101616&countColor=787D2D&style=plastic" alt="Robloxians" />
+  <img src="https://ghtb-counter.vercel.app/api/counter?username=Jesters-Circus&label=Students&color=A35DB0&labelColor=E2C1E7&labelBgColor=AC96EB&countColor=E2C1E7&style=plastic" alt="Robloxians" width="500" />
 </p>
 
 <p align="center">
@@ -12,15 +12,10 @@
   <img width="1000" alt="42709" src="https://github.com/user-attachments/assets/4efc843f-c52c-4bf4-9383-381662f61282" />
 </p>
 
-$$\quad$$
-
-$$\color{#74856D}{\text{ᴍᴏꜱᴛ ʟɪᴋᴇʟʏ ᴡɪᴛʜ ꜰʀɪᴇɴᴅꜱ, ɪ ᴇɴᴄᴏᴜʀᴀɢᴇ ʏᴏᴜ ᴛᴏ ɪɴᴛᴇʀᴀᴄᴛ ᴡɪᴛʜ ᴍᴇ; ɪ ᴅᴏɴ'ᴛ ʙɪᴛᴇ.}}$$
-
-$$\quad$$
-
+$$\color{#A35DB0}{\text{ᴍᴏꜱᴛ ʟɪᴋᴇʟʏ ᴡɪᴛʜ ꜰʀɪᴇɴᴅꜱ, ɪ ᴇɴᴄᴏᴜʀᴀɢᴇ ʏᴏᴜ ᴛᴏ ɪɴᴛᴇʀᴀᴄᴛ ᴡɪᴛʜ ᴍᴇ; ɪ ᴅᴏɴ'ᴛ ʙɪᴛᴇ.}}$$
 <p align="left">
-$$\color{#787D2D}{\text{ɪ ᴄᴀɴ ᴏɴʟʏ ꜰʀɪᴇɴᴅ ʏᴏᴜ ᴏɴᴄᴇ ᴡᴇ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴇᴀᴄʜ ᴏᴛʜᴇʀ ʙᴇᴛᴛᴇʀ.}}$$
-<p align="right"> $$\color{#866224}{\text{ᴅᴏ ᴛᴀᴋᴇ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴍᴀᴋᴇ ᴀʟᴏᴛ ᴏꜰ ᴊᴏᴋᴇꜱ.}}$$
+$$\color{#E2C1E7}{\text{ɪ ᴄᴀɴ ᴏɴʟʏ ꜰʀɪᴇɴᴅ ʏᴏᴜ ᴏɴᴄᴇ ᴡᴇ ɢᴇᴛ ᴛᴏ ᴋɴᴏᴡ ᴇᴀᴄʜ ᴏᴛʜᴇʀ ʙᴇᴛᴛᴇʀ.}}$$
+<p align="right"> $$\color{#AC96EB}{\text{ᴅᴏ ᴛᴀᴋᴇ ɴᴏᴛᴇ ᴛʜᴀᴛ ɪ ᴍᴀᴋᴇ ᴀʟᴏᴛ ᴏꜰ ᴊᴏᴋᴇꜱ.}}$$
 
 <p align="center">
   <a href="https://jesterscircus.atabook.org">
